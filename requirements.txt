@@ -1,0 +1,10 @@
+You First need to have Python Programming Language.(Recommended 3.X.X)
+
+Things to know:
+1) pygame
+2) numpy
+3) sys
+
+Additional Modules used:
+1) math
+2) random
